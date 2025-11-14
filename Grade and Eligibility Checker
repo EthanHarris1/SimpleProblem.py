@@ -1,0 +1,27 @@
+# Grade and eligibility checker
+
+# Ask the user for their numeric grade and missing assignments
+grade = int(input("Enter your numeric grade (0-100): "))
+missing = int(input("How many assignments are missing? "))
+
+# Decide the letter grade using comparison operators and if/elif/else
+if grade >= 90:
+    letter = "A"
+elif grade >= 80:
+    letter = "B"
+elif grade >= 70:
+    letter = "C"
+elif grade >= 60:
+    letter = "D"
+else:
+    letter = "F"
+
+print(f"\nYour letter grade is: {letter}")
+
+# Use Boolean logic (and) to decide eligibility
+if grade >= 70 and missing == 0:
+    print("You are passing and eligible for sports and clubs!")
+elif grade >= 70 and missing > 0:
+    print("You are passing, but you need to turn in missing work to stay eligible.")
+else:
+    print("You are not passing. Talk to your teacher about a plan to improve.")
